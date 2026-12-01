@@ -1,7 +1,12 @@
-HR Analysis Dashboard | Power BI Project
-<p align="center">
-  <img src="HR_Analysis_Dashboard.png" alt="HR Analysis Dashboard" width="100%">
-</p>
+# Sales Analysis Dashboard
+
+## Excel Dashboard
+
+![Excel Dashboard](excel_dashboard.png)
+
+## Power BI Dashboard
+
+![Power BI Dashboard](powerbi_dashboard.png)
 Project Overview
 This Human Resources (HR) Analysis Dashboard was created in Microsoft Power BI to provide an interactive overview of employee data, workforce demographics, department distribution, performance levels, and employment types.
 Key Performance Indicators (KPIs)
