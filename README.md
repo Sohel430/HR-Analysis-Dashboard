@@ -11,7 +11,9 @@ status, experience, and workforce analytics.
 
 ## 🖼️ Dashboard Preview
 
-![HR Analysis Dashboard](HR_Analysis_Dashboard.png)
+![HR Analysis Dashboard]
+<img width="1914" height="1009" alt="image" src="https://github.com/user-attachments/assets/be882f5d-664d-4e04-af4e-738351241893" />
+
 
 ## 📌 Key Performance Indicators (KPIs)
 
