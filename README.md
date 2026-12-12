@@ -48,4 +48,6 @@ status, experience, and workforce analytics.
 - Visualize employee performance.
 - Monitor employee status and demographics.
 - Support data-driven HR decisions.
-
+- 
+## Project Objective
+The main objective of this project is to analyze HR data, identify workforce trends, evaluate employee performance, monitor employee distribution, and provide meaningful insights for better HR management and data-driven decision-making.
