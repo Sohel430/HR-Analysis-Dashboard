@@ -1,53 +1,53 @@
+
 # HR Analysis Dashboard | Power BI
 
 ## 📊 Project Overview
 
-This project presents an interactive HR Analysis Dashboard 
-developed using Microsoft Power BI.
-
-The dashboard provides insights into employee data, 
-department performance, gender distribution, employee 
-status, experience, and workforce analytics.
+This project presents an interactive HR Analysis Dashboard developed using Microsoft Power BI. It provides valuable insights into employee data, workforce distribution, department performance, employee status, and gender diversity.
 
 ## 🖼️ Dashboard Preview
 
 ![HR Analysis Dashboard]
-<img width="1914" height="1009" alt="image" src="https://github.com/user-attachments/assets/be882f5d-664d-4e04-af4e-738351241893" />
+<img width="1918" height="1012" alt="image" src="https://github.com/user-attachments/assets/a1989942-1834-4d45-a17c-18f97e510456" />
 
 
 ## 📌 Key Performance Indicators (KPIs)
 
-- Total Employees: 285
-- Active Employees: 229
-- Inactive Employees: 56
-- Average Experience: 2K
-- Average Age: 38.54
+- Total Employees: 500
+- Active Employees: 399
+- Inactive Employees: 101
+- Average Experience: 3K
+- Average Age: 38.09
 
 ## 📈 Dashboard Features
 
 - Department-wise Employee Analysis
-- Performance Distribution
-- Gender Distribution
-- Department Employee Count
-- Employee Type Analysis
+- Employee Performance Distribution
+- Gender Distribution Analysis
+- Department-wise Employee Count
+- Employee Type Analysis (Permanent, Contract & Probation)
 - Average Monthly Sales Trends
-- Gender and Department Filters
+- Interactive Department and Gender Filters
+
+## 🎯 Project Objective
+
+The main objective of this project is to analyze HR data, identify workforce trends, evaluate employee performance, monitor employee distribution, and provide meaningful insights for better HR management and data-driven decision-making.
 
 ## 🛠️ Tools & Technologies
 
 - Microsoft Power BI
 - Power Query
 - DAX
-- Data Visualization
+- Data Cleaning
 - Data Analysis
+- Data Visualization
 
-## 🎯 Project Objectives
+## 👨‍💻 Created By
 
-- Analyze employee information.
-- Understand department-wise workforce distribution.
-- Visualize employee performance.
-- Monitor employee status and demographics.
-- Support data-driven HR decisions.
-- 
-## Project Objective
-The main objective of this project is to analyze HR data, identify workforce trends, evaluate employee performance, monitor employee distribution, and provide meaningful insights for better HR management and data-driven decision-making.
+**MD SOHEL RANA**
+
+HR Analytics | Data Analytics | Power BI
+
+- GitHub: https://github.com/Sohel430
+- LinkedIn: https://www.linkedin.com/in/md-sohel-rana-3081aa341/
+
