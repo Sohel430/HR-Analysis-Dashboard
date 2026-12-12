@@ -42,12 +42,9 @@ The main objective of this project is to analyze HR data, identify workforce tre
 - Data Analysis
 - Data Visualization
 
-## 👨‍💻 Created By
 
-**MD SOHEL RANA**
+## Project Objective
 
-HR Analytics | Data Analytics | Power BI
-
-- GitHub: https://github.com/Sohel430
+The main objective of this project is to analyze HR data, identify workforce trends, evaluate employee performance, monitor employee distribution, and provide meaningful insights for better HR management and data-driven decision-making.
 - LinkedIn: https://www.linkedin.com/in/md-sohel-rana-3081aa341/
 
